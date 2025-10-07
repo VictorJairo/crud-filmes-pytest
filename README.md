@@ -11,16 +11,18 @@ Pequeno projeto que implementa um C.R.U.D de filmes em memória com testes unit�
 - É possivel deletar filmes adicionados.
 
 ## Como Executar o Projeto
-### No Terminal coloque a seguinte sequencia:
+ No terminal, execute a seguinte sequência:
 
-- ```bash
-- git clone https://github.com/VictorJairo/crud-filmes-pytest.git
-- pip install -r requirements.txt
-- cd crud_filmes
-- pytest 
-- pytest --cov=app --cov-report=term-missing
+```bash
+git clone https://github.com/VictorJairo/crud-filmes-pytest.git
+cd crud_filmes
+pip install -r requirements.txt
+python -m pytest
+python -m pytest --cov=app --cov-report=term-missing
+```
 
-## Relatório de Cobertura de Testes
+
+## Print do Relatório de Cobertura de Testes
 
 ![Cobertura](coverage.png)
 
